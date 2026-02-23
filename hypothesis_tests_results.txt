@@ -1,0 +1,46 @@
+HYPOTHESIS TEST RESULTS
+Statistical Business Analysis Project
+
+--------------------------------------------------
+
+1) One-Sample t-Test
+Test: Is mean Total_Sales different from 50,000?
+
+p-value = 5.667 × 10^-11
+
+Conclusion:
+Since p < 0.05, we reject the null hypothesis.
+The mean Total_Sales is significantly different from 50,000.
+
+
+--------------------------------------------------
+
+2) ANOVA Test (Regional Comparison)
+
+p-value = 0.097
+
+Conclusion:
+Since p > 0.05, we fail to reject the null hypothesis.
+There is no statistically significant difference in Total_Sales across regions.
+
+
+--------------------------------------------------
+
+3) Pearson Correlation Significance Test
+Testing relationship between Quantity and Total_Sales
+
+Correlation Coefficient (r) = 0.688
+p-value = 2.58 × 10^-15
+
+Conclusion:
+Since p < 0.05, Quantity has a statistically significant positive relationship with Total_Sales.
+
+
+--------------------------------------------------
+
+OVERALL SUMMARY
+
+• Quantity significantly drives sales.
+• Sales differ significantly from the benchmark value (50,000).
+• Regional differences are not statistically significant.
+• Strong regression model (R² = 0.884) supports predictive analysis.
